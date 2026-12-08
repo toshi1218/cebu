@@ -1,8 +1,8 @@
 name: Auto Deploy
 
+# Site closed (redirects to ph-document.com). Run manually only.
 on:
-  push:
-    branches: ["master"]
+  workflow_dispatch:
 
 permissions:
   contents: write
